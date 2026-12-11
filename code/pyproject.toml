@@ -1,0 +1,23 @@
+[project]
+name = "pelvic-source-mapping"
+version = "0.1.0"
+description = "Before the first ablation mapping the pelvic source of atypical lower-limb varicosities"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5,<3", "numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.urls]
+"Referenced CT backbone" = "https://github.com/StanfordMIMI/Merlin"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pelvicmap"]
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
+
+[tool.isort]
+profile = "black"

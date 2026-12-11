@@ -1,0 +1,119 @@
+{
+  "cohorts": {
+    "development": {
+      "age_iqr": [
+        38,
+        56
+      ],
+      "age_median": 47,
+      "female_percent": 91.4,
+      "limbs": 7904,
+      "patients": 6128,
+      "point_positive_limb_percent": 34.6,
+      "prior_ablation_percent": 22.8,
+      "regions": 3,
+      "screening_flow": {
+        "analysed": 7904,
+        "incomplete_protocol": 612,
+        "non_diagnostic": 388,
+        "prior_pelvic_intervention": 237,
+        "records_unavailable": 271,
+        "screened": 9412
+      },
+      "sites": 6
+    },
+    "external": {
+      "age_iqr": [
+        40,
+        58
+      ],
+      "age_median": 49,
+      "female_percent": 89.6,
+      "limbs": 1868,
+      "patients": 1412,
+      "point_positive_limb_percent": 34.1,
+      "prior_ablation_percent": 26.4,
+      "regions": 1,
+      "screening_flow": {
+        "analysed": 1868,
+        "incomplete_protocol": 141,
+        "non_diagnostic": 118,
+        "prior_pelvic_intervention": 37,
+        "records_unavailable": 40,
+        "screened": 2204
+      },
+      "sites": 2
+    },
+    "prospective": {
+      "age_iqr": [
+        39,
+        57
+      ],
+      "age_median": 48,
+      "female_percent": 90.8,
+      "limbs": 1912,
+      "patients": 1584,
+      "point_positive_limb_percent": 36.1,
+      "prior_ablation_percent": 29.4,
+      "regions": 3,
+      "screening_flow": {
+        "analysed": 1912,
+        "incomplete_protocol": 120,
+        "non_diagnostic": 92,
+        "prior_pelvic_intervention": 38,
+        "records_unavailable": 28,
+        "screened": 2190
+      },
+      "sites": 3
+    }
+  },
+  "development_periods": {
+    "2016–2018": 2318,
+    "2019–2021": 2904,
+    "2022–2024": 2682
+  },
+  "development_protocols": {
+    "Cart-based duplex with CT venography": 4186,
+    "Cart-based duplex with MR venography": 1321,
+    "Handheld duplex with CT venography": 1742,
+    "Handheld duplex without cross-sectional imaging": 655
+  },
+  "external_sites": {
+    "Pooled": {
+      "escape_points_as_labelled": 637,
+      "limbs": 1868
+    },
+    "V": {
+      "escape_points_as_labelled": 361,
+      "limbs": 1044
+    },
+    "W": {
+      "escape_points_as_labelled": 276,
+      "limbs": 824
+    }
+  },
+  "kind": "published_aggregate_counts",
+  "manuscript": "Before the first ablation mapping the pelvic source of atypical lower-limb varicosities",
+  "pdf_sha256": "3461488d75cf8cefccc561bf6ef542a185984576d135520a33ecb6b99f7ede64",
+  "prospective_site_phase": {
+    "A": {
+      "silent": 352,
+      "visible": 508
+    },
+    "B": {
+      "silent": 258,
+      "visible": 373
+    },
+    "C": {
+      "silent": 172,
+      "visible": 249
+    }
+  },
+  "source_tables": {
+    "cohorts": "Tables 1–2, page 5",
+    "development_periods": "Table S11, page 37",
+    "development_protocols": "Table S10, page 37",
+    "external_sites": "Table S9, page 37",
+    "prospective_site_phase": "Table S12, page 37"
+  }
+}

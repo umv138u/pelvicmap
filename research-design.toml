@@ -1,0 +1,36 @@
+[readers]
+width = 128
+duplex_channels = 136
+venogram_channels = 118
+chart_width = 292
+attention_heads = 4
+transformer_layers = 2
+expert_width = 1424
+
+[routing]
+experts = 8
+selected = 2
+capacity = 1.25
+use_mask = true
+use_record = true
+use_venogram = true
+combination = "experts"
+
+[training]
+epochs = 60
+batch = 32
+accumulation = 2
+patience = 8
+learning_rate = 0.0003
+weight_decay = 0.01
+balance = 0.01
+entropy = 0.001
+strength = 0.5
+seed = 193
+folds = 5
+
+[grid]
+frames = 12
+pixels = 48
+spacing_mm = 1.0
+max_interpolated_voxels = 67108864
